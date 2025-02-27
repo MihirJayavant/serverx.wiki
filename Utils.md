@@ -1,5 +1,3 @@
-# ServerX Utils
-
 [![JSR](https://jsr.io/badges/@serverx/utils)](https://jsr.io/@serverx/utils)
 
 A collection of utility functions and helper packages commonly used in API
